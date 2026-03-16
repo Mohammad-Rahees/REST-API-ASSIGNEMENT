@@ -1,0 +1,19 @@
+{
+  "name": "database-task",
+  "version": "1.0.0",
+  "description": "A REST API for managing posts with Express and Mongoose.",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^8.2.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
